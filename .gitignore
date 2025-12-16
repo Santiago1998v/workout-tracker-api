@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/tasks.db
+data/tasks.json
+*.log
+.DS_Store
+.vscode/
